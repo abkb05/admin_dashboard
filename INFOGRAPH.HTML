@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Rise of Generative AI in Daily Life</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #F7F7F7;
+            color: #2D2D2D;
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 300px;
+            max-height: 400px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 350px;
+            }
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <div class="container mx-auto p-4 md:p-8 max-w-7xl">
+
+        <header class="text-center py-12">
+            <h1 class="text-4xl md:text-6xl font-black text-[#00A6ED] tracking-tight">The Generative AI Revolution</h1>
+            <p class="mt-4 text-lg md:text-xl text-gray-600 max-w-3xl mx-auto">Beyond the hype, powerful AI models are becoming essential tools in our professional and personal lives. This is your guide to understanding the landscape.</p>
+        </header>
+
+        <main class="space-y-16">
+
+            <section class="bg-white rounded-lg shadow-md p-6 md:p-8">
+                <h2 class="text-3xl font-bold text-center mb-2">What is Generative AI?</h2>
+                <p class="text-center text-gray-600 mb-8 max-w-2xl mx-auto">It's a type of AI that doesn't just analyze data—it creates new, original content. The process follows a clear, multi-stage workflow from raw data to refined output.</p>
+                <div class="flex flex-col md:flex-row items-center justify-center space-y-4 md:space-y-0 md:space-x-4">
+                    <div class="flex items-center flex-col md:flex-row text-center md:text-left">
+                        <div class="p-4 bg-[#00A6ED] text-white rounded-full w-16 h-16 flex items-center justify-center font-bold text-2xl">1</div>
+                        <div class="md:ml-4 mt-2 md:mt-0">
+                            <h3 class="font-semibold">Data Collection</h3>
+                            <p class="text-sm text-gray-500">Gathering vast datasets.</p>
+                        </div>
+                    </div>
+                    <div class="text-2xl font-bold text-[#FFB400] transform rotate-90 md:rotate-0">→</div>
+                    <div class="flex items-center flex-col md:flex-row text-center md:text-left">
+                        <div class="p-4 bg-[#7FB800] text-white rounded-full w-16 h-16 flex items-center justify-center font-bold text-2xl">2</div>
+                        <div class="md:ml-4 mt-2 md:mt-0">
+                            <h3 class="font-semibold">Model Training</h3>
+                            <p class="text-sm text-gray-500">Learning patterns & structures.</p>
+                        </div>
+                    </div>
+                    <div class="text-2xl font-bold text-[#FFB400] transform rotate-90 md:rotate-0">→</div>
+                    <div class="flex items-center flex-col md:flex-row text-center md:text-left">
+                        <div class="p-4 bg-[#F6511D] text-white rounded-full w-16 h-16 flex items-center justify-center font-bold text-2xl">3</div>
+                        <div class="md:ml-4 mt-2 md:mt-0">
+                            <h3 class="font-semibold">Tuning & Refinement</h3>
+                            <p class="text-sm text-gray-500">Adapting for specific tasks.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <section>
+                <h2 class="text-3xl font-bold text-center mb-8">Meet Your AI Assistants</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <div class="bg-white rounded-lg shadow-md p-6 text-center">
+                        <h3 class="font-bold text-xl text-[#00A6ED]">ChatGPT 5</h3>
+                        <p class="text-gray-500 mt-1">The Creative Partner</p>
+                    </div>
+                    <div class="bg-white rounded-lg shadow-md p-6 text-center">
+                        <h3 class="font-bold text-xl text-[#7FB800]">Google Gemini</h3>
+                        <p class="text-gray-500 mt-1">The Multimodal Powerhouse</p>
+                    </div>
+                    <div class="bg-white rounded-lg shadow-md p-6 text-center">
+                        <h3 class="font-bold text-xl text-[#FFB400]">Anthropic Claude</h3>
+                        <p class="text-gray-500 mt-1">The Ethical Collaborator</p>
+                    </div>
+                    <div class="bg-white rounded-lg shadow-md p-6 text-center">
+                        <h3 class="font-bold text-xl text-[#F6511D]">Perplexity</h3>
+                        <p class="text-gray-500 mt-1">The Research Engine</p>
+                    </div>
+                     <div class="bg-white rounded-lg shadow-md p-6 text-center">
+                        <h3 class="font-bold text-xl text-gray-700">Grok</h3>
+                        <p class="text-gray-500 mt-1">The Unconventional Assistant</p>
+                    </div>
+                     <div class="bg-white rounded-lg shadow-md p-6 text-center">
+                        <h3 class="font-bold text-xl text-blue-800">DeepSeek</h3>
+                        <p class="text-gray-500 mt-1">The Code Specialist</p>
+                    </div>
+                     <div class="bg-white rounded-lg shadow-md p-6 text-center">
+                        <h3 class="font-bold text-xl text-orange-600">Qwen</h3>
+                        <p class="text-gray-500 mt-1">The Creative Engine</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                <div class="bg-white rounded-lg shadow-md p-6 md:p-8">
+                    <h2 class="text-2xl font-bold mb-2">AI Model Capabilities Compared</h2>
+                    <p class="text-gray-600 mb-4">Each model has unique strengths. This comparison, based on user experience and technical analysis, shows how they stack up across key areas. ChatGPT and Claude lead in creativity, while Gemini and DeepSeek excel in coding.</p>
+                    <div class="chart-container h-80 md:h-96">
+                        <canvas id="modelComparisonChart"></canvas>
+                    </div>
+                </div>
+                <div class="bg-white rounded-lg shadow-md p-6 md:p-8">
+                    <h2 class="text-2xl font-bold mb-2">Best Tool for the Task</h2>
+                    <p class="text-gray-600 mb-4">Need to write code, conduct research, or brainstorm? The right tool makes all the difference. Perplexity is the clear winner for verifiable research due to its built-in citations.</p>
+                    <div class="chart-container h-80 md:h-96">
+                        <canvas id="taskRankingChart"></canvas>
+                    </div>
+                </div>
+            </section>
+            
+            <section class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                <div class="bg-white rounded-lg shadow-md p-6 md:p-8">
+                    <h2 class="text-2xl font-bold mb-2">The Rise of Open Source</h2>
+                    <p class="text-gray-600 mb-4">The AI landscape is shifting. While proprietary models from giants like OpenAI and Google once dominated, a massive open-source ecosystem, led by models like Qwen and DeepSeek, is democratizing access to powerful AI and fostering global innovation.</p>
+                    <div class="chart-container h-80 md:h-96">
+                        <canvas id="openSourceChart"></canvas>
+                    </div>
+                </div>
+                 <div class="bg-white rounded-lg shadow-md p-6 md:p-8 h-full">
+                    <h2 class="text-2xl font-bold mb-2">The Ethical Tightrope</h2>
+                    <p class="text-gray-600 mb-6">With great power comes great responsibility. AI systems can inherit and amplify human biases, pose privacy risks, and challenge academic integrity. Responsible use requires constant vigilance.</p>
+                    <div class="space-y-4">
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 w-12 h-12 rounded-full bg-[#F6511D] text-white flex items-center justify-center text-2xl font-bold">!</div>
+                            <div class="ml-4">
+                                <h4 class="font-semibold">AI Bias</h4>
+                                <p class="text-gray-500">Models can perpetuate stereotypes from training data, affecting everything from hiring to law enforcement.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 w-12 h-12 rounded-full bg-[#FFB400] text-white flex items-center justify-center text-2xl font-bold">?</div>
+                            <div class="ml-4">
+                                <h4 class="font-semibold">AI Hallucinations</h4>
+                                <p class="text-gray-500">On average, models are truthful only <span class="font-bold">25%</span> of the time on the TruthfulQA test. Always verify facts.</p>
+                            </div>
+                        </div>
+                         <div class="flex items-start">
+                            <div class="flex-shrink-0 w-12 h-12 rounded-full bg-[#00A6ED] text-white flex items-center justify-center text-2xl font-bold">🛡️</div>
+                            <div class="ml-4">
+                                <h4 class="font-semibold">Data Privacy</h4>
+                                <p class="text-gray-500">Personal data used for training can be difficult to erase, posing challenges to regulations like GDPR.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <footer class="text-center py-12 mt-8 border-t">
+            <p class="text-gray-500">Infographic based on the research paper by Abdulkhalq Bhatli, 22 BSCS 61, Quest Nawabshah.</p>
+            <p class="text-sm text-gray-400 mt-2">Supervisor: Dr. Aijaz</p>
+        </footer>
+
+    </div>
+
+    <script>
+        const wrapLabel = (label, maxWidth) => {
+            const words = label.split(' ');
+            const lines = [];
+            let currentLine = '';
+            words.forEach(word => {
+                if ((currentLine + word).length > maxWidth) {
+                    lines.push(currentLine.trim());
+                    currentLine = '';
+                }
+                currentLine += word + ' ';
+            });
+            lines.push(currentLine.trim());
+            return lines;
+        };
+
+        const tooltipTitleCallback = (tooltipItems) => {
+            const item = tooltipItems[0];
+            let label = item.chart.data.labels[item.dataIndex];
+            if (Array.isArray(label)) {
+                return label.join(' ');
+            }
+            return label;
+        };
+        
+        const chartColors = {
+            blue: '#00A6ED',
+            green: '#7FB800',
+            yellow: '#FFB400',
+            orange: '#F6511D',
+            darkGray: '#2D2D2D'
+        };
+
+        const modelComparisonCtx = document.getElementById('modelComparisonChart').getContext('2d');
+        new Chart(modelComparisonCtx, {
+            type: 'radar',
+            data: {
+                labels: ['Creativity', 'Coding', 'Research', 'Accuracy', ['Ethical', 'Focus']],
+                datasets: [{
+                    label: 'ChatGPT 5',
+                    data: [9, 8, 6, 7, 6],
+                    backgroundColor: 'rgba(0, 166, 237, 0.2)',
+                    borderColor: chartColors.blue,
+                    pointBackgroundColor: chartColors.blue,
+                }, {
+                    label: 'Gemini',
+                    data: [6, 9, 7, 8, 7],
+                    backgroundColor: 'rgba(127, 184, 0, 0.2)',
+                    borderColor: chartColors.green,
+                    pointBackgroundColor: chartColors.green,
+                }, {
+                    label: 'Claude',
+                    data: [8, 8, 7, 8, 9],
+                    backgroundColor: 'rgba(255, 180, 0, 0.2)',
+                    borderColor: chartColors.yellow,
+                    pointBackgroundColor: chartColors.yellow,
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: {
+                        position: 'top',
+                    },
+                    tooltip: {
+                        callbacks: {
+                            title: tooltipTitleCallback
+                        }
+                    }
+                },
+                scales: {
+                    r: {
+                        angleLines: {
+                            color: '#e2e8f0'
+                        },
+                        grid: {
+                            color: '#e2e8f0'
+                        },
+                        pointLabels: {
+                            font: {
+                                size: 14
+                            }
+                        },
+                        ticks: {
+                            backdropColor: 'transparent'
+                        }
+                    }
+                }
+            }
+        });
+
+        const taskRankingCtx = document.getElementById('taskRankingChart').getContext('2d');
+        new Chart(taskRankingCtx, {
+            type: 'bar',
+            data: {
+                labels: [
+                    wrapLabel('Verifiable Research & Fact-Checking', 16),
+                    wrapLabel('Coding & Technical Support', 16),
+                    wrapLabel('Creative Writing & Brainstorming', 16)
+                ],
+                datasets: [{
+                    label: 'Perplexity',
+                    data: [9, 3, 2],
+                    backgroundColor: chartColors.orange,
+                }, {
+                    label: 'DeepSeek',
+                    data: [5, 9, 4],
+                    backgroundColor: '#1e40af',
+                }, {
+                    label: 'ChatGPT 5',
+                    data: [6, 8, 9],
+                    backgroundColor: chartColors.blue,
+                }]
+            },
+            options: {
+                indexAxis: 'y',
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: {
+                        position: 'top',
+                    },
+                    tooltip: {
+                        callbacks: {
+                            title: tooltipTitleCallback
+                        }
+                    }
+                },
+                scales: {
+                    x: {
+                        stacked: true,
+                        grid: {
+                            display: false
+                        }
+                    },
+                    y: {
+                        stacked: true,
+                        grid: {
+                            display: false
+                        }
+                    }
+                }
+            }
+        });
+        
+        const openSourceCtx = document.getElementById('openSourceChart').getContext('2d');
+        new Chart(openSourceCtx, {
+            type: 'doughnut',
+            data: {
+                labels: ['Proprietary Models (OpenAI, Google, etc.)', 'Open-Source Ecosystem (Qwen, DeepSeek, etc.)'],
+                datasets: [{
+                    data: [55, 45],
+                    backgroundColor: [chartColors.blue, chartColors.green],
+                    borderColor: '#F7F7F7',
+                    borderWidth: 4
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: {
+                        position: 'bottom',
+                    },
+                    tooltip: {
+                        callbacks: {
+                            title: tooltipTitleCallback
+                        }
+                    }
+                }
+            }
+        });
+    </script>
+
+</body>
+</html>
